@@ -16,7 +16,6 @@ As soon as I pronounce the word codeless or code-free, you might be thinking tha
 
 <table>
 <thead>
-<tr>
 <th align="left"><strong>Method Name</strong></th>
 
 </tbody>
