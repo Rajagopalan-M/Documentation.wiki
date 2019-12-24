@@ -11,3 +11,12 @@ Clear the text field by pressing backspace button and then type into the text fi
 
 <h2>type_var_into_TF<h3>Param: locator, action, name, variableName<h3> </h2> <br>
 Type the value inside the variable into the textfield.
+
+<h2>typeAndNoWait<h3>Param: locator, action, name, data<h3> </h2> <br>
+Type and don't wait for page load.
+
+<h2>typeInTextArea<h3>Param: locator, action, name, data<h3> </h2> <br>
+Type into the text area 
+
+<h2>typeRandomString<h3>Param: locator, action, name, data<h3> </h2> <br>
+Type the random string data will receive the number of character.
