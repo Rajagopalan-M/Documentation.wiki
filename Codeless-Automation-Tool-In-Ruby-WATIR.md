@@ -14,8 +14,7 @@ As soon as I pronounce the word codeless or code-free, you might be thinking tha
 
 Here is opening sheet in Excel in which you specify the necessary details
 
-<h2>type</h2><br>
-<h1>locator, action, name, data</h1>
+<h2>type : <h3>locator, action, name, data<h3> </h2> <br>
 
 This action types the data into the text_field and it clears the data in the text_field before it types.
 
