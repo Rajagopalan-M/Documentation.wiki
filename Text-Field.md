@@ -1,13 +1,9 @@
 <h1>Text Field</h1>
 
-<h2>type<h3>Param: locator, action, name, data<h3> </h2> <br>
-Types the data into the text_field and it clears the data in the text_field before it types and also press the tab button at the end.
+<h2>type<h3>Param: locator, action, name, data<h3> </h2> <br>Types the data into the text_field and it clears the data in the text_field before it types and also press the tab button at the end.
 
-<h2>typeAndNoTab<h3>Param: locator, action, name, data<h3> </h2> <br>
-Types the data into the text_field and it clears the data in the text_field before it types and it doesn't press the tab button at the end.
+<h2>typeAndNoTab<h3>Param: locator, action, name, data<h3> </h2> <br>Types the data into the text_field and it clears the data in the text_field before it types and it doesn't press the tab button at the end.
 
-<h2>clearAndType<h3>Param: locator, action, name, data<h3> </h2> <br>
-clears the text field by pressing backspace button and then type into the text field. 
+<h2>clearAndType<h3>Param: locator, action, name, data<h3> </h2> <br>clears the text field by pressing backspace button and then type into the text field. 
 
-<h2>type_var_into_TF<h3>Param: locator, action, name, variableName<h3> </h2> <br>
-Type the value inside the variable into the textfield.
+<h2>type_var_into_TF<h3>Param: locator, action, name, variableName<h3> </h2> <br>Type the value inside the variable into the textfield.
