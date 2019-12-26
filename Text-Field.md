@@ -1,6 +1,6 @@
 <h1>Text Field</h1>
 
-<h2>type<h3><table><tr><td>Name</td><td>Locator</td><td>Action</td><td>Test</td></h2> <br>
+<h2>type<h3><table><tr><td>Name</td><td>Locator</td><td>Action</td><td>Test</td></tr></table></h2> <br>
 Types the data into the text_field and it clears the data in the text_field before it types and also press the tab button at the end.
 
 <h2>typeAndNoTab<h3>Param: locator, action, name, data<h3> </h2> <br>
