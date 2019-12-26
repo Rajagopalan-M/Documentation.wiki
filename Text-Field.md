@@ -53,6 +53,8 @@ Type the value in the variable into the textfield.
 </tr>
 </table> </h2> <br>
 
+Type the text into the textfield and no wait for pageload when it tabs out.
+
 <h2>typeInTextArea
 <table>
 <tr>
@@ -72,7 +74,7 @@ Type into the text area
 <td>test</td>
 </tr>
 </table> </h2> <br>
-Type into the text area and no wait for page load.
+Type into the text area and no wait for pageload when it tabs out.
 
 <h2>typeRandomName<table>
 <tr>
@@ -82,5 +84,4 @@ Type into the text area and no wait for page load.
 <td>10</td>
 </tr>
 </table>  </h2> <br>
-Type the random string, data column will receive the number of character. The fourth column has the number of character that random string holds. 
-
+Type the random string, data column will receive the number of character that random string has to be generated.
