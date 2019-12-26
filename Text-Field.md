@@ -74,12 +74,12 @@ Type into the text area
 </table> </h2> <br>
 Type into the text area and no wait for page load.
 
-<h2>typeRandomString<table>
+<h2>typeRandomName<table>
 <tr>
-<td>Name</td>
-<td>id=PQ_UWNotes</td>
-<td>typeRandomString</td>
-<td>8</td>
+<td>Applicant First Name</td>
+<td>id=PQA_FirstName</td>
+<td>typeRandomName</td>
+<td>10</td>
 </tr>
 </table>  </h2> <br>
 Type the random string data will receive the number of character. The fourth column has the number of character that random string holds. 
