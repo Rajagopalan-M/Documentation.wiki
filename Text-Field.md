@@ -1,6 +1,6 @@
 <h1>Text Field</h1>
 
-<h2>type<h3>Param: locator, action, name, data<h3> </h2> <br>
+<h2>type<h3><table><tr><td>Name</td><td>Locator</td><td>Action</td><td>Test</td></h2> <br>
 Types the data into the text_field and it clears the data in the text_field before it types and also press the tab button at the end.
 
 <h2>typeAndNoTab<h3>Param: locator, action, name, data<h3> </h2> <br>
@@ -18,5 +18,9 @@ Type and don't wait for page load.
 <h2>typeInTextArea<h3>Param: locator, action, name, data<h3> </h2> <br>
 Type into the text area 
 
+<h2>typeInTextAreaAndNoWait<h3>Param: locator, action, name, data<h3> </h2> <br>
+Type into the text area and no wait for page load.
+
 <h2>typeRandomString<h3>Param: locator, action, name, data<h3> </h2> <br>
 Type the random string data will receive the number of character.
+
