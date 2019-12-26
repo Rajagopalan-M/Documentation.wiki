@@ -1,7 +1,7 @@
 <h1>Text Field</h1>
 
 <h2>type<h3>
-<table style="width:100%">
+<table>
 <tr>
 <td>Effective date</td>
 <td>id=PQ_EffectiveDate</td>
