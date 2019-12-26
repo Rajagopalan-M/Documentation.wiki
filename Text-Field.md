@@ -82,5 +82,5 @@ Type into the text area and no wait for page load.
 <td>8</td>
 </tr>
 </table>  </h2> <br>
-Type the random string data will receive the number of character.
+Type the random string data will receive the number of character. The fourth column has the number of character that random string holds. 
 
