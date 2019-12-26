@@ -13,10 +13,3 @@ As soon as I pronounce the word codeless or code-free, you might be thinking tha
 <h2>Here is the list of elements and available actions</h2>
 
 [TextField](https://github.com/Rajagopalan-M/Documentation/wiki/Text-Field)
-
-<table>
-<thead>
-<th align="left"><strong>Method Name</strong></th>
-
-</tbody>
-</table>
