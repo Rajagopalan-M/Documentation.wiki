@@ -112,7 +112,7 @@ Type the random date into the text_field, data column will receive the range bet
 <td>Today's Date</td>
 <td>id=todaysDate</td>
 <td>typeTodayDate</td>
-<td></td>
+<td>y</td>
 </tr>
 </table>  </h2> <br>
 Type the today's date in mm/dd/yyyy format.
