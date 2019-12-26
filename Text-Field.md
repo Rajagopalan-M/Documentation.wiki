@@ -53,15 +53,34 @@ Type the value inside the variable into the textfield.
 </tr>
 </table> </h2> <br>
 
-<h2>typeAndNoWait<h3>Param: locator, action, name, data<h3> </h2> <br>
-Type and don't wait for page load.
-
-<h2>typeInTextArea<h3>Param: locator, action, name, data<h3> </h2> <br>
+<h2>typeInTextArea
+<table>
+<tr>
+<td>Endorsement Notes</td>
+<td>id=PQ_UWNotes</td>
+<td>typeInTextArea</td>
+<td>test</td>
+</tr>
+</table> </h2> <br>
 Type into the text area 
 
-<h2>typeInTextAreaAndNoWait<h3>Param: locator, action, name, data<h3> </h2> <br>
+<h2>typeInTextAreaAndNoWait<table>
+<tr>
+<td>Endorsement Notes</td>
+<td>id=PQ_UWNotes</td>
+<td>typeInTextAreaAndNoWait</td>
+<td>test</td>
+</tr>
+</table> </h2> <br>
 Type into the text area and no wait for page load.
 
-<h2>typeRandomString<h3>Param: locator, action, name, data<h3> </h2> <br>
+<h2>typeRandomString<table>
+<tr>
+<td>Name</td>
+<td>id=PQ_UWNotes</td>
+<td>typeRandomString</td>
+<td>8</td>
+</tr>
+</table>  </h2> <br>
 Type the random string data will receive the number of character.
 
