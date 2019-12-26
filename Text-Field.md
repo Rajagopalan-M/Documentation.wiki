@@ -35,7 +35,16 @@ Types the data into the text_field and it clears the data in the text_field befo
 </table> </h2> <br>
 Clear the text field by pressing backspace button and then type into the text field. 
 
-<h2>type_var_into_TF<h3>Param: locator, action, name, variableName<h3> </h2> <br>
+<h2>type_var_into_TF<table>
+<tr>
+<td>Customer Number</td>
+<td>id=10_1_7</td>
+<td>type_var_into_TF</td>
+<td>VariableName</td>
+</tr>
+</table> </h2> <br>
+
+ </h2> <br>
 Type the value inside the variable into the textfield.
 
 <h2>typeAndNoWait<h3>Param: locator, action, name, data<h3> </h2> <br>
