@@ -97,4 +97,32 @@ Type the random string, data column will receive the number of character that ra
 </table>  </h2> <br>
 Type the random number into the text_field, data column will receive total digits that random number has to be generated.
 
+<h2>typeRandomDate<table>
+<tr>
+<td>DOB</td>
+<td>id=PQAUD_DOB</td>
+<td>typeRandomDate</td>
+<td>1960-2000</td>
+</tr>
+</table>  </h2> <br>
+Type the random date into the text_field, data column will receive the range between the years within which random date has to be generated.
+
+<h2>typeTodayDate<table>
+<tr>
+<td>Today's Date</td>
+<td>id=todaysDate</td>
+<td>typeTodayDate</td>
+<td></td>
+</tr>
+</table>  </h2> <br>
+Type the today's date in mm/dd/yyyy format.
 	
+<h2>typePreRequisite<table>
+<tr>
+<td>Policy/Quote Number</td>
+<td>id=shWF_DataValue</td>
+<td>typePreRequisite</td>
+<td>QuoteId</td>
+</tr>
+</table>  </h2> <br>
+Type the preRequisite into the textfield, data colum would receive the variable from which value would be extracted. If you give _ before the text, the exact text would be taken for an example, if you give _233434 then 233434 would be taken. 
