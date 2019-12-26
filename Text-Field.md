@@ -85,3 +85,16 @@ Type into the text area and no wait for pageload when it tabs out.
 </tr>
 </table>  </h2> <br>
 Type the random string, data column will receive the number of character that random string has to be generated.
+
+
+<h2>typeRandomNumber<table>
+<tr>
+<td>Driver's  Licence #</td>
+<td>id=PQAUD_DLNumber</td>
+<td>typeRandomNumber</td>
+<td>7</td>
+</tr>
+</table>  </h2> <br>
+Type the random number into the text_field, data column will receive total digits that random number has to be generated.
+
+	
