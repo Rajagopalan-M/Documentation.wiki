@@ -1,9 +1,9 @@
 <h1>Text Field</h1>
 
 <h2>type<h3>
-<table border=2>
+<table style="width:100%">
 <tr>
-<td border=2>Effective date</td>
+<td>Effective date</td>
 <td>id=PQ_EffectiveDate</td>
 <td>type</td>
 <td>11/02/2018</td>
