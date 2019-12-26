@@ -2,8 +2,8 @@
 
 <h2>type<h3>
 <table border=2>
-<tr >
-<td border=2>Effective date</td>
+<tr border=2>
+<td>Effective date</td>
 <td>id=PQ_EffectiveDate</td>
 <td>type</td>
 <td>11/02/2018</td>
