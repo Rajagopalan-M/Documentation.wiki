@@ -24,7 +24,6 @@ Types the data into the text_field and it clears the data in the text_field befo
  </h2> <br>
 Types the data into the text_field and it clears the data in the text_field before it types and it doesn't press the tab button at the end.
 
-
 <h2>clearAndType<table>
 <tr>
 <td>Experience Mode</td>
@@ -43,9 +42,16 @@ Clear the text field by pressing backspace button and then type into the text fi
 <td>VariableName</td>
 </tr>
 </table> </h2> <br>
-
- </h2> <br>
 Type the value inside the variable into the textfield.
+
+<h2>typeAndNoWait<table>
+<tr>
+<td>Insured name</td>
+<td>id=PQ_MemberName</td>
+<td>typeAndNoWait</td>
+<td>AB & A AUTO SALES</td>
+</tr>
+</table> </h2> <br>
 
 <h2>typeAndNoWait<h3>Param: locator, action, name, data<h3> </h2> <br>
 Type and don't wait for page load.
