@@ -8,7 +8,7 @@
 </tr>
 </table>
 </h2> <br>
-Select the option Package in the Business Segment Select List. 
+Select the given option in the data column in the specified select list and In the above example, Package option would be selected in the Business Segment selectlist. 
 
 <h2>multiSelect
 <table>
@@ -32,4 +32,4 @@ Select multiple options in the multiselect list. In the above example, it would 
 </tr>
 </table>
 </h2> <br>
-Select the option Package in the Business Segment Select List. This selection would happen via Javascript.
+Select the given option in the data column in the specified select list via Javascript and In the above example, Package option would be selected in the Business Segment selectlist. 
