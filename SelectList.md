@@ -8,4 +8,4 @@
 </tr>
 </table>
 </h2> <br>
-Select the option Package in Business Segment Select List. 
+Select the option Package in the Business Segment Select List. 
