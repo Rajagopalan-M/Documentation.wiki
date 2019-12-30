@@ -1,6 +1,6 @@
-<h2>A Minimal Introduction to the code-free automation framework</h2>
+<h2>A Minimal Exordium to the code-free automation framework</h2>
 
-Here is an automation framework in which you don't have to code rather what's needed is Excel entry. Mere excel entry drives the browser and creates the beautiful report for you.
+Here is an automation framework in which you don't have to code rather what's needed is Excel ingress. Mere excel ingression drives the browser and engenders the comely report for you.
 
 <h2>Introduction to WATIR</h2>
 
