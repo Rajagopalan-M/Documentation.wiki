@@ -8,7 +8,7 @@ You all might have heard of Selenium but very few heard of WATIR. WATIR is prist
 
 <h2>Framework is not an omission of coding</h2>
 
-As anon as I pronounce the word codeless or code-free, you might be cerebrating that this framework would closes the chance of coding, Definitely not! It impeccably sanctions you to code and sanction you to invoke your self-contained module along with other modules in excel. I have detailed that later in this page how to code and invoke your code from Excel.
+As anon as I pronounce the word codeless or code-free, you might be cerebrating that this framework would closes the chance of coding, Definitely not! It impeccably sanctions you to code and sanction you to invoke your self-contained module along with other modules in excel. 
 
 <h2>Here is the list of elements and available actions</h2>
 
