@@ -18,4 +18,6 @@ As anon as I pronounce the word codeless or code-free, you might be cerebrating 
 
 [Radio Button](https://github.com/Rajagopalan-M/Documentation/wiki/Radio-Button)
 
+[CheckBox](https://github.com/Rajagopalan-M/Documentation/wiki/CheckBox)
+
 [Button](https://github.com/Rajagopalan-M/Documentation/wiki/Button)
