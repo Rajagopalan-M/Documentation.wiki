@@ -11,6 +11,19 @@
 
 clicks the element, Data column need 'y' for that click to happen. If you leave data column empty, then that click would be skipped for the corresponding testcase. 
 
+<h2>clickAndNoWait
+<table>
+<tr>
+<td>Continue on Pre-Issue Questions</td>
+<td>id=Continue</td>
+<td>clickAndNoWait</td>
+<td>y</td>
+</tr>
+</table>
+</h2> <br>
+
+clicks the element but it doesn't wait for pageLoad, Data column need 'y' for that click to happen. If you leave data column empty, then that click would be skipped for the corresponding testcase. 
+
 <h2>clickButton
 <table>
 <tr>
