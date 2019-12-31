@@ -63,3 +63,45 @@ clicks the Link, Data column need 'y' for that click to happen. If you leave dat
 </h2> <br>
 
 clicks the Span, Data column need 'y' for that click to happen. If you leave data column empty, then that click would be skipped for the corresponding testcase. 
+
+<h2>clickLabel
+<table>
+<tr>
+<td>Filter</td>
+<td>id=filterbuttonPolGrid</td>
+<td>clickLabel</td>
+<td>y</td>
+</tr>
+</table>
+</h2> <br>
+
+clicks the Label, Data column need 'y' for that click to happen. If you leave data column empty, then that click would be skipped for the corresponding testcase. Mostly this method is useful when checkbox is overlayed by the label.
+
+<h2>viewAndClick
+<table>
+<tr>
+<td>Filter</td>
+<td>id=filterbuttonPolGrid</td>
+<td>viewAndClick</td>
+<td>y</td>
+</tr>
+</table>
+</h2> <br>
+
+First off, it brings the element into the view and the clicks the element, Data column need 'y' for that click to happen. If you leave data column empty, then that click would be skipped for the corresponding testcase. 
+
+
+<h2>hover
+<table>
+<tr>
+<td>WorkManComp</td>
+<td>text=Workers Comp</td>
+<td>hover</td>
+<td></td>
+</tr>
+</table>
+</h2> <br>
+
+Hover the mouse over the element.
+
+		
