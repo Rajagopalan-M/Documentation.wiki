@@ -10,6 +10,19 @@
 </h2> <br>
 Select the given option in the data column in the specified select list and In the above example, Package option would be selected in the Business Segment selectlist. 
 
+<h2>selectAndAcceptPopUp
+<table>
+<tr>
+<td>Business Segment</td>
+<td>id=wPQ_BusSegment</td>
+<td>selectAndAcceptPopUp</td>
+<td>Package</td>
+</tr>
+</table>
+</h2> <br>
+Select the given option in the data column in the specified select list and it accepts the pop up as a result of that selection.
+
+
 <h2>multiSelect
 <table>
 <tr>
