@@ -11,7 +11,7 @@
 
 Close the new window which is opened as a result of the click.
 
-<h2>SwiftToNewWindow
+<h2>switchToWin
 <table>
 <tr>
 <td>SwiftToNewWindow</td>
@@ -24,7 +24,7 @@ Close the new window which is opened as a result of the click.
 
 Switch to the new window.
 
-<h2>SwitftToDefaultWindow
+<h2>switchToDWin
 <table>
 <tr>
 <td>SwitftToDefaultWindow
@@ -38,7 +38,7 @@ Switch to the new window.
 
 Switch to the default window.
 
-<h2>CloseCurrentWindow
+<h2>closeWindow
 <table>
 <tr>
 <td>CloseCurrentWindow
