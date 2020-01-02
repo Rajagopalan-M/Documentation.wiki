@@ -1,6 +1,6 @@
 <h2>A Minimal Exordium to the code-free automation framework</h2>
 
-Here is an automation framework in which you don't have to code rather what's needed is Excel ingress. Mere excel ingression drives the browser and engenders the comely report for you.
+Here is an automation framework written in Ruby Programming language in which you don't have to code rather what's needed is Excel ingress. Mere excel ingression drives the browser and engenders the comely report for you.
 
 <h2>Exordium to WATIR</h2>
 
