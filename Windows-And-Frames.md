@@ -96,7 +96,7 @@ Opens the new window in the same browser.
 <h2>acceptPopUp
 <table>
 <tr>
-<td></td>
+<td>Accept the Alert</td>
 <td>id=ok</td>
 <td>acceptPopUp</td>
 <td></td>
