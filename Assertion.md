@@ -4,7 +4,7 @@
 <table>
 <tr>
 <td>CheckCancelStatus</td>
-<td>xpath=//label[normalize-space()='Policy Status:']/following-sibling::label</td>
+<td>id=elementId</td>
 <td>verify_element_text_eql_exMsg</td>
 <td>Cancelled</td>
 </tr>
@@ -17,7 +17,7 @@ Compares the element text with expected message, If it's not equal, testcase wou
 <table>
 <tr>
 <td>CheckCancelStatus</td>
-<td>xpath=//label[normalize-space()='Policy Status:']/following-sibling::label</td>
+<td>id=elementId</td>
 <td>verify_element_text_inc_exMsg</td>
 <td>Cancelled</td>
 </tr>
@@ -31,7 +31,7 @@ Verify whether the element text includes expected message, If it's not, testcase
 <table>
 <tr>
 <td>CheckCancelStatus</td>
-<td>xpath=//label[normalize-space()='Policy Status:']/following-sibling::label</td>
+<td>id=elementId</td>
 <td>verify_exMsg_inc_element_text</td>
 <td>Cancelled</td>
 </tr>
