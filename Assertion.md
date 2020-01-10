@@ -177,3 +177,44 @@ Verifies the text field exist or not, if test case fail for 'exist' it will disp
 </h3> <br>
 
 Verifies the text field is blank or empty, if not blank, test case would fail and display message "This Text Field is not empty but it is expected to be empty"
+
+<h1>Select List</h1>
+
+<h3>verifySelectedOption
+<table>
+<tr>
+<td>Verify State</td>
+<td>id=elementId</td>
+<td>verifySelectedOption</td>
+<td>Texas</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the selected option from select list, if the selected option is different, test case will fail with message "Given option is not the default one now, The default option currently now is =actual option="
+
+<h3>verifyOptions
+<table>
+<tr>
+<td>Verify State</td>
+<td>id=elementId</td>
+<td>verifyOptions</td>
+<td>Texas</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the list of options available in the select list, if any option is not there, test case will fail with message "he given below options are not found in the corresponding select list =List of options= Not Found"
+
+<h3>verifyOptionsExcFirstOption
+<table>
+<tr>
+<td>Verify State</td>
+<td>id=elementId</td>
+<td>verifyOptionsExcFirstOption</td>
+<td>Texas</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the list of options excluding first option available in the select list, if any option is not there, test case will fail with message "he given below options are not found in the corresponding select list =List of options= Not Found"
