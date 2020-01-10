@@ -345,10 +345,10 @@ Verifies the value stored in two variables are equal, if not equal, then test ca
 <h3>verify_var_eql_preRequisite
 <table>
 <tr>
-<td>Verify variables</td>
+<td>Verify policy number</td>
 <td>a</td>
 <td>verify_var_eql_preRequisite</td>
-<td>PoliciyId</td>
+<td>PolicyId</td>
 </tr>
 </table>
 </h3> <br>
