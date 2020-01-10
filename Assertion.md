@@ -1,6 +1,6 @@
 <h1>Element</h1>
 
-<h2>verify_element_text_eql_exMsg
+<h3>verify_element_text_eql_exMsg
 <table>
 <tr>
 <td>CheckCancelStatus</td>
@@ -9,11 +9,11 @@
 <td>Cancelled</td>
 </tr>
 </table>
-</h2> <br>
+</h3> <br>
 
 Compares the element text with expected message, If it's not equal, testcase would fail with the message of actual against expected.
 
-<h2>verify_element_text_inc_exMsg
+<h3>verify_element_text_inc_exMsg
 <table>
 <tr>
 <td>CheckCancelStatus</td>
@@ -22,12 +22,12 @@ Compares the element text with expected message, If it's not equal, testcase wou
 <td>Cancelled</td>
 </tr>
 </table>
-</h2> <br>
+</h3> <br>
 
 Verify whether the element text includes expected message, If it's not, testcase would fail with the message of actual against expected.
 
 
-<h2>verify_exMsg_inc_element_text
+<h3>verify_exMsg_inc_element_text
 <table>
 <tr>
 <td>CheckCancelStatus</td>
@@ -36,11 +36,11 @@ Verify whether the element text includes expected message, If it's not, testcase
 <td>Cancelled</td>
 </tr>
 </table>
-</h2> <br>
+</h3> <br>
 
 Verify whether expected message includes element text, If it's not, testcase would fail with the message of actual against expected.
 
-<h2>verify_element_exists?
+<h3>verify_element_exists?
 <table>
 <tr>
 <td>Policy Label</td>
@@ -49,11 +49,11 @@ Verify whether expected message includes element text, If it's not, testcase wou
 <td>y</td>
 </tr>
 </table>
-</h2> <br>
+</h3> <br>
 
 Checks whether element exists or not, if it doesn't exist, then test case would fail with message of element not found 
 
-<h2>verify_element_not_exists?
+<h3>verify_element_not_exists?
 <table>
 <tr>
 <td>Policy Label</td>
@@ -62,11 +62,11 @@ Checks whether element exists or not, if it doesn't exist, then test case would 
 <td>y</td>
 </tr>
 </table>
-</h2> <br>
+</h3> <br>
 
 Checks whether element doesn't exist, if it exist, then test case would fail with message of element DOES exist but expected to be not existed
 
-<h2>verify_element_visible?
+<h3>verify_element_visible?
 <table>
 <tr>
 <td>Policy Label</td>
@@ -75,11 +75,11 @@ Checks whether element doesn't exist, if it exist, then test case would fail wit
 <td>y</td>
 </tr>
 </table>
-</h2> <br>
+</h3> <br>
 
-Verify whether element is visible, if element is not visible, then test case would fail with message "element is not visible but expected to be visible"
+Verifies whether element is visible, if element is not visible, then test case would fail with message "element is not visible but expected to be visible"
 
-<h2>verify_element_not_visible?
+<h3>verify_element_not_visible?
 <table>
 <tr>
 <td>Policy Label</td>
@@ -88,6 +88,92 @@ Verify whether element is visible, if element is not visible, then test case wou
 <td>y</td>
 </tr>
 </table>
-</h2> <br>
+</h3> <br>
 
-Verify whether element is not visible, if element is visible, then test case would fail with message "element is visible but expected to be not visible"
+Verifies whether element is not visible, if element is visible, then test case would fail with message "element is visible but expected to be not visible"
+
+<h1>Text Field</h1>
+
+<h3>verify_TF_text_eql_exMsg
+<table>
+<tr>
+<td>Verify Policy Stats</td>
+<td>id=elementId</td>
+<td>verify_TF_text_eql_exMsg</td>
+<td>Cancelled</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the text field text with expected message, if it's not equal, test case would fail with the message "Expected message doesn't match with Actual message"
+
+<h3>verify_TF_text_inc_exMsg
+<table>
+<tr>
+<td>Verify Policy Stats</td>
+<td>id=elementId</td>
+<td>verify_TF_text_inc_exMsg</td>
+<td>Audit in Progress</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the text field text includes expected message, if it's not equal, test case would fail with the message "Expected message doesn't match with Actual message"
+
+<h3>verify_TF_value_eql_exMsg
+<table>
+<tr>
+<td>Verify Policy Issue Date</td>
+<td>id=elementId</td>
+<td>verify_TF_value_eql_exMsg</td>
+<td>01/01/2019</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the text field value with expected message, if it's not equal, test case would fail with the message "Expected message doesn't match with Actual message"
+
+<h3>verify_TF_value_inc_exMsg
+<table>
+<tr>
+<td>Verify Full Name</td>
+<td>id=elementId</td>
+<td>verify_TF_value_inc_exMsg</td>
+<td>Dravid</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the text field value with expected message, if it's not equal, test case would fail with the message "Expected message doesn't match with Actual message"
+
+<h3>verify_TF_exists?
+<table>
+<tr>
+<td>Verify first name</td>
+<td>id=elementId</td>
+<td>verify_TF_exists?</td>
+<td>exist</td>
+</tr>
+<tr>
+<td>Verify first name</td>
+<td>id=elementId</td>
+<td>verify_TF_exists?</td>
+<td>not-exist</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the text field exist or not, if test case fail for 'exist' it will display message "field doesn't exist but expected to be existed" and for 'not-exist' it will display message "field DOES exist but expected to be not existed"
+
+<h3>verify_TF_empty?
+<table>
+<tr>
+<td>Verify expiration date</td>
+<td>id=elementId</td>
+<td>verify_TF_empty?</td>
+<td>y</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the text field is blank or empty, if not blank, test case would fail and display message "This Text Field is not empty but it is expected to be empty"
