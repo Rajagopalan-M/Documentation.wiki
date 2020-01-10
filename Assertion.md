@@ -328,3 +328,29 @@ Verifies the division is exist or not, if test case fail for 'exist' it will dis
 </h3> <br>
 
 Verifies the alert pop up is present, if not present, then test case will fail with message "Pop Up doesn't show up"
+
+<h3>verify_var1_eql_var2
+<table>
+<tr>
+<td>Verify variables</td>
+<td>VAR_a</td>
+<td>verify_var1_eql_var2</td>
+<td>b</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the value stored in two variables are equal, if not equal, then test case will fail with message "Expected value doesn't match with actual value"
+
+<h3>verify_var_eql_preRequisite
+<table>
+<tr>
+<td>Verify variables</td>
+<td>a</td>
+<td>verify_var_eql_preRequisite</td>
+<td>PoliciyId</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the value stored in variables with prerequisite are equal, if not equal, then test case will fail with message "Expected value doesn't match with actual value"
