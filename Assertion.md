@@ -218,3 +218,113 @@ Verifies the list of options available in the select list, if any option is not 
 </h3> <br>
 
 Verifies the list of options excluding first option available in the select list, if any option is not there, test case will fail with message "he given below options are not found in the corresponding select list =List of options= Not Found"
+
+<h1>Button and Other</h1>
+
+<h3>verifyLink
+<table>
+<tr>
+<td>Verify Create Full Quote Link</td>
+<td>text=Full Quote</td>
+<td>verifyLink</td>
+<td>exist</td>
+</tr>
+<tr>
+<td>Verify Create Full Quote Link</td>
+<td>text=Full Quote</td>
+<td>verifyLink</td>
+<td>not-exist</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the link is exist or not, if test case fail for 'exist' it will display message "field doesn't exist but expected to be existed" and for 'not-exist' it will display message "field DOES exist but expected to be not existed"
+
+<h3>verifyLabel
+<table>
+<tr>
+<td>Verify Create Full Quote Label</td>
+<td>xpath=//table//thead/label</td>
+<td>verifyLabel</td>
+<td>exist</td>
+</tr>
+<tr>
+<td>Verify Create Full Quote Label</td>
+<td>xpath=//table//thead/label</td>
+<td>verifyLabel</td>
+<td>not-exist</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the label is exist or not, if test case fail for 'exist' it will display message "field doesn't exist but expected to be existed" and for 'not-exist' it will display message "field DOES exist but expected to be not existed"
+
+<h3>verifyButton
+<table>
+<tr>
+<td>Verify Save Details Button</td>
+<td>id=Save</td>
+<td>verifyButton</td>
+<td>exist</td>
+</tr>
+<tr>
+<td>Verify Save Details Button</td>
+<td>id=Save</td>
+<td>verifyButton</td>
+<td>not-exist</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the button is exist or not, if test case fail for 'exist' it will display message "field doesn't exist but expected to be existed" and for 'not-exist' it will display message "field DOES exist but expected to be not existed"
+
+<h3>verifyDivison
+<table>
+<tr>
+<td>Verify Save Details Button</td>
+<td>xpath=//div[@class='suggestion']</td>
+<td>verifyDivison</td>
+<td>exist</td>
+</tr>
+<tr>
+<td>Verify Save Details Button</td>
+<td>xpath=//div[@class='suggestion']</td>
+<td>verifyDivison</td>
+<td>not-exist</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the division is exist or not, if test case fail for 'exist' it will display message "field doesn't exist but expected to be existed" and for 'not-exist' it will display message "field DOES exist but expected to be not existed"
+
+<h3>verifyCheckBox
+<table>
+<tr>
+<td>Verify Save Details Button</td>
+<td>id=SameAsMailingAddress</td>
+<td>verifyCheckBox</td>
+<td>exist</td>
+</tr>
+<tr>
+<td>Verify Save Details Button</td>
+<td>id=SameAsMailingAddress</td>
+<td>verifyCheckBox</td>
+<td>not-exist</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the division is exist or not, if test case fail for 'exist' it will display message "field doesn't exist but expected to be existed" and for 'not-exist' it will display message "field DOES exist but expected to be not existed"
+
+<h3>verifyJSPopUp
+<table>
+<tr>
+<td>Verify Alert Pop Up</td>
+<td>locator=nil</td>
+<td>verifyJSPopUp</td>
+<td>y</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies the alert pop up is present, if not present, then test case will fail with message "Pop Up doesn't show up"
