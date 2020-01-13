@@ -342,12 +342,12 @@ Verifies the alert pop up is present, if not present, then test case will fail w
 
 Verifies the value stored in two variables are equal, if not equal, then test case will fail with message "Expected value doesn't match with actual value"
 
-<h3>verify_var_eql_preRequisite
+<h3>verify_var_eql_preReq
 <table>
 <tr>
 <td>Verify policy number</td>
 <td>a</td>
-<td>verify_var_eql_preRequisite</td>
+<td>verify_var_eql_preReq</td>
 <td>PolicyId</td>
 </tr>
 </table>
