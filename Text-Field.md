@@ -76,6 +76,16 @@ Type into the text area
 </table> </h2> <br>
 Type into the text area and no wait for pageload when it tabs out.
 
+<h2>clearTextField<table>
+<tr>
+<td>First Name</td>
+<td>id=FirstName</td>
+<td>clearTextField</td>
+<td>y</td>
+</tr>
+</table> </h2> <br>
+Clear the text field.
+
 <h2>typeRandomName<table>
 <tr>
 <td>Applicant First Name</td>
