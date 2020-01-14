@@ -329,6 +329,8 @@ Verifies the division is exist or not, if test case fail for 'exist' it will dis
 
 Verifies the alert pop up is present, if not present, then test case will fail with message "Pop Up doesn't show up"
 
+<h1>Working with Variables and preRequisite</h1>
+
 <h3>verify_var1_eql_var2
 <table>
 <tr>
