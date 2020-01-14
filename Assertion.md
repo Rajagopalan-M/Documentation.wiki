@@ -335,7 +335,7 @@ Verifies the alert pop up is present, if not present, then test case will fail w
 <table>
 <tr>
 <td>Verify variables</td>
-<td>VAR_a</td>
+<td>a</td>
 <td>verify_var1_eql_var2</td>
 <td>b</td>
 </tr>
