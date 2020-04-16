@@ -91,19 +91,6 @@ Takes the text of any link element and stores it into a variable.
 Takes the text of any selectlist and stores it into a variable.
 <br>Note : This variable can be used in the same testcase only, not in any other test case.
 
-<h2>setSelectListText
-<table>
-<tr>
-<td>Set text of selectlist to variable a</td>
-<td>id=country</td>
-<td>setSelectListText</td>
-<td>a</td>
-</tr>
-</table>
-</h2> <br>
-Takes the text of any selectlist and stores it into a variable.
-<br>Note : This variable can be used in the same testcase only, not in any other test case.
-
 <h2>setResult
 <table>
 <tr>
