@@ -11,7 +11,7 @@
 </table>
 </h2> <br>
 Takes the text from any element(eg: span, heading) and sets it into a variable.
-**Note** : This variable can be using in the same testcase only. not in any other test case.
+****Note**** : This variable can be using in the same testcase only. not in any other test case.
 
 <h2>setTextFieldText
 <table>
