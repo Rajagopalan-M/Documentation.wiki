@@ -11,7 +11,7 @@
 </table>
 </h2> <br>
 Takes the text from any element(eg: span, heading) and sets it into a variable.
-****Note**** : This variable can be using in the same testcase only. not in any other test case.
+Note : This variable can be using in the same testcase only. not in any other test case.
 
 <h2>setTextFieldText
 <table>
@@ -24,7 +24,7 @@ Takes the text from any element(eg: span, heading) and sets it into a variable.
 </table>
 </h2> <br>
 Takes the text of a textfield and sets it into a variable.
-**Note** : This variable can be using in the same testcase only. not in any other test case.
+Note : This variable can be using in the same testcase only. not in any other test case.
 
 <h2>setTextFieldValue
 <table>
@@ -37,4 +37,4 @@ Takes the text of a textfield and sets it into a variable.
 </table>
 </h2> <br>
 Takes the value of a textfield and sets it into a variable.
-**Note** : This variable can be using in the same testcase only. not in any other test case.
+Note : This variable can be using in the same testcase only. not in any other test case.
