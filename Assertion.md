@@ -92,6 +92,32 @@ Verifies whether element is visible, if element is not visible, then test case w
 
 Verifies whether element is not visible, if element is visible, then test case would fail with message "element is visible but expected to be not visible"
 
+<h3>verify_element_empty?
+<table>
+<tr>
+<td>FieldName</td>
+<td>id=elementId</td>
+<td>verify_element_empty?</td>
+<td>y</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies whether the element has any content, If it has any content it throws the error
+
+<h3>verify_element_not_empty?
+<table>
+<tr>
+<td>FieldName</td>
+<td>id=elementId</td>
+<td>verify_element_not_empty?</td>
+<td>y</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies whether the element has any content, If it has not has any content it throws the error
+
 <h1>Text Field</h1>
 
 <h3>verify_TF_text_eql_exMsg
