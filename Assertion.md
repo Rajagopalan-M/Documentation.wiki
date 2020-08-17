@@ -384,6 +384,19 @@ Verifies the alert pop up is present, if not present, then test case will fail w
 
 Verifies the value stored in two variables are equal, if not equal, then test case will fail with message "Expected value doesn't match with actual value"
 
+<h3>verify_var1_not_equal_to_var2
+<table>
+<tr>
+<td>Verify var1<>var2</td>
+<td>a</td>
+<td>verify_var1_not_equal_to_var2</td>
+<td>b</td>
+</tr>
+</table>
+</h3> <br>
+
+Verify the contents of the variables are not equal. If it is equal, then it throws the error. 
+
 <h3>verify_var_eql_preReq
 <table>
 <tr>
