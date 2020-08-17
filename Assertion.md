@@ -304,6 +304,20 @@ Verifies the label is exist or not, if test case fail for 'exist' it will displa
 
 Verifies the button is exist or not, if test case fail for 'exist' it will display message "field doesn't exist but expected to be existed" and for 'not-exist' it will display message "field DOES exist but expected to be not existed"
 
+<h3>verify_button_enabled
+<table>
+<tr>
+<td>Verify Button Enabled</td>
+<td>id=Save</td>
+<td>verify_button_enabled</td>
+<td>y</td>
+</tr>
+</table>
+</h3> <br>
+
+Verifies button enabled or not. If It is not enabled it throws the exception that button is not enabled.
+
+
 <h3>verifyDivison
 <table>
 <tr>
