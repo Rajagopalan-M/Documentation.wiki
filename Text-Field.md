@@ -34,6 +34,17 @@ Types the data into the text_field and it clears the data in the text_field befo
 </table> </h2> <br>
 Clear the text field by pressing backspace button and then type into the text field. 
 
+<h2>clearTypeAndNoTab<table>
+<tr>
+<td>Experience Mode</td>
+<td>id=ChooseMod</td>
+<td>clearTypeAndNoTab</td>
+<td>10</td>
+</tr>
+</table> </h2> <br>
+Clear the text field by pressing backspace button and then type into the text field and at the end, it would not press the tab button.
+
+
 <h2>type_var_into_TF<table>
 <tr>
 <td>Customer Number</td>
