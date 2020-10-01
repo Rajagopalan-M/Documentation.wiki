@@ -137,6 +137,17 @@ Type the random date into the text_field, data column will receive the range bet
 </tr>
 </table>  </h2> <br>
 Type the today's date in mm/dd/yyyy format.
+
+<h2>type_random_email<table>
+<tr>
+<td>RandomEmail</td>
+<td>id=PQAUD_DOB</td>
+<td>type_random_email</td>
+<td>5</td>
+</tr>
+</table>  </h2> <br>
+Type Random Email id, Data column mentions the number of character. @gmail will automatically be appended.
+
 	
 <h2>typePreRequisite<table>
 <tr>
