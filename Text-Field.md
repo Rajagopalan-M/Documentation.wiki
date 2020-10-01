@@ -146,7 +146,7 @@ Type the today's date in mm/dd/yyyy format.
 <td>5</td>
 </tr>
 </table>  </h2> <br>
-Type Random Email id, Data column mentions the number of character. @gmail will automatically be appended.
+Type Random Email id, Data column mentions the number of character. @gmail.com will automatically be appended.
 
 	
 <h2>typePreRequisite<table>
