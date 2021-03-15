@@ -145,19 +145,6 @@ Takes the value from a prerequisite and stores it into a variable.
 </h2> <br>
 Takes the text stored in a variable and extracts the certain text or value by applying regular expression and stored it in the same variable.
 
-
-<h2>applyRegEx
-<table>
-<tr>
-<td>Extract value or text from variable a</td>
-<td>(?<=Policy:) \w+-\w+</td>
-<td>applyRegEx</td>
-<td>a</td>
-</tr>
-</table>
-</h2> <br>
-Takes the text stored in a variable and extracts the certain text or value by applying regular expression and stored it in the same variable.
-
 <h2>mov_L_to_T
 <table>
 <tr>
