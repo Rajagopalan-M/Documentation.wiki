@@ -101,14 +101,13 @@ Takes the text of any selectlist and stores it into a variable.
 </tr>
 <tr>
 <td>Set text of element to variable QuoteId</td>
-<td>id=quoteNumber</td>
+<td>id=quoteNumber<br>(?<=Policy:) \w+-\w+</td>
 <td>setResult</td>
 <td>QuoteId</td>
 </tr>
 </table>
 </h2> <br>
-Takes the text from a variable or any element and stores it into a variable, this variable can be used in further testcases.
-<br>Note : This variable can be used in the same scenario only, not in any other scenario.
+Takes the text from a variable or any element and stores it into a variable, this variable can be used in further testcases. And if regular expression is given under the element locator as shown above, then the extracted text will be applied with that regular expression and the result will be stored into the variable which is in the data column.
 
 <h2>printText
 <table>
