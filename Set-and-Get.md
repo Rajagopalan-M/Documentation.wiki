@@ -158,26 +158,26 @@ Takes the text stored in a variable and extracts the certain text or value by ap
 </h2> <br>
 Takes the text stored in a variable and extracts the certain text or value by applying regular expression and stored it in the same variable.
 
-<h2>setResult_into_Svar
+<h2>mov_L_to_T
 <table>
 <tr>
-<td>Set variable value into scenario variable Quote</td>
+<td>Set variable value into TestSuite variable Quote</td>
 <td>a</td>
-<td>setResult_into_Svar</td>
+<td>mov_L_to_T</td>
 <td>Quote</td>
 </tr>
 </table>
 </h2> <br>
-Take a value from variable and sets it into scenario variable, this scenario variable can be used in other scenarios as well.
+Take the value of a local variable which is in the locator column and set that value into the testsuite variable which is in the data column
 
-<h2>setScenarioResult
+<h2>mov_T_to_L
 <table>
 <tr>
-<td>Set scenario variable value into variable a</td>
+<td>Set TestSuite variable value into local variable a</td>
 <td>Quote</td>
-<td>setScenarioResult</td>
+<td>mov_T_to_L</td>
 <td>a</td>
 </tr>
 </table>
 </h2> <br>
-Take a value from scenario variable and sets it into a variable, this scenario variable can be from a different scenario.
+Take a value of a TestSuite variable which is in the locator column and set it into the local variable which is in the data column.
