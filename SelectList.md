@@ -62,7 +62,7 @@ Selects the option by label
 Select the given option in the data column in the specified select list and it accepts the pop up as a result of that selection.
 
 
-<h2>multiSelect
+<h2>multi_select
 <table>
 <tr>
 <td>System Groups</td>
