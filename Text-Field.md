@@ -12,33 +12,33 @@
 </h2> <br>
 Types the data into the text_field and it clears the data in the text_field before it types and also press the tab button at the end.
 
-<h2>typeAndNoTab
+<h2>type_and_no_tab
 <table>
 <tr>
 <td>SIC Code</td>
 <td>id=CodeTextPrim</td>
-<td>typeAndNoTab</td>
+<td>type_and_no_tab</td>
 <td>3519</td>
 </tr>
 </table>
  </h2> <br>
 Types the data into the text_field and it clears the data in the text_field before it types and it doesn't press the tab button at the end.
 
-<h2>clearAndType<table>
+<h2>clear_and_type<table>
 <tr>
 <td>Experience Mode</td>
 <td>id=ChooseMod</td>
-<td>clearAndType</td>
+<td>clear_and_type</td>
 <td>10</td>
 </tr>
 </table> </h2> <br>
 Clear the text field by pressing backspace button and then type into the text field. 
 
-<h2>clearTypeAndNoTab<table>
+<h2>clear_type_and_no_tab<table>
 <tr>
 <td>Experience Mode</td>
 <td>id=ChooseMod</td>
-<td>clearTypeAndNoTab</td>
+<td>clear_type_and_no_tab</td>
 <td>10</td>
 </tr>
 </table> </h2> <br>
@@ -55,43 +55,43 @@ Clear the text field by pressing backspace button and then type into the text fi
 </table> </h2> <br>
 Type the value in the variable into the textfield.
 
-<h2>typeAndNoWait<table>
+<h2>type_and_no_wait<table>
 <tr>
 <td>Insured name</td>
 <td>id=PQ_MemberName</td>
-<td>typeAndNoWait</td>
+<td>type_and_no_wait</td>
 <td>AB & A AUTO SALES</td>
 </tr>
 </table> </h2> <br>
 
 Type the text into the textfield and no wait for pageload when it tabs out.
 
-<h2>typeInTextArea
+<h2>type_in_textarea
 <table>
 <tr>
 <td>Endorsement Notes</td>
 <td>id=PQ_UWNotes</td>
-<td>typeInTextArea</td>
+<td>type_in_textarea</td>
 <td>test</td>
 </tr>
 </table> </h2> <br>
 Type into the text area 
 
-<h2>typeInTextAreaAndNoWait<table>
+<h2>type_in_textarea_and_no_wait<table>
 <tr>
 <td>Endorsement Notes</td>
 <td>id=PQ_UWNotes</td>
-<td>typeInTextAreaAndNoWait</td>
+<td>type_in_textarea_and_no_wait</td>
 <td>test</td>
 </tr>
 </table> </h2> <br>
 Type into the text area and no wait for pageload when it tabs out.
 
-<h2>clearTextField<table>
+<h2>clear_textfield<table>
 <tr>
 <td>First Name</td>
 <td>id=FirstName</td>
-<td>clearTextField</td>
+<td>clear_textfield</td>
 <td>y</td>
 </tr>
 </table> </h2> <br>
@@ -108,45 +108,65 @@ Clear the text field.
 Type the random string, data column will receive the number of character that random string has to be generated.
 
 
-<h2>typeRandomNumber<table>
+<h2>type_random_name<table>
 <tr>
 <td>Driver's  Licence #</td>
 <td>id=PQAUD_DLNumber</td>
-<td>typeRandomNumber</td>
+<td>type_random_name</td>
+<td>7</td>
+</tr>
+</table>  </h2> <br>
+Type the random string into the text_field, random string formed using the given number of character in the data column. In the above case,it's 7.
+
+<h2>type_random_number<table>
+<tr>
+<td>Driver's  Licence #</td>
+<td>id=PQAUD_DLNumber</td>
+<td>type_random_number</td>
 <td>7</td>
 </tr>
 </table>  </h2> <br>
 Type the random number into the text_field, data column will receive total digits that random number has to be generated.
 
-<h2>typeRandomDate<table>
+<h2>type_random_date<table>
 <tr>
 <td>DOB</td>
 <td>id=PQAUD_DOB</td>
-<td>typeRandomDate</td>
+<td>type_random_date</td>
 <td>1960-2000</td>
 </tr>
 </table>  </h2> <br>
 Type the random date into the text_field, data column will receive the range between the years within which random date has to be generated.
 
-<h2>typeTodayDate<table>
+<h2>type_random_age<table>
+<tr>
+<td>Age</td>
+<td>id=age</td>
+<td>type_random_age</td>
+<td>30-60</td>
+</tr>
+</table>  </h2> <br>
+Type the random age into the text field and the data column will the range.
+
+<h2>type_random_email<table>
+<tr>
+<td>Age</td>
+<td>id=age</td>
+<td>type_random_email</td>
+<td>8</td>
+</tr>
+</table>  </h2> <br>
+Type the random gmail id, data column will the number to generate the random string for the email.
+
+<h2>type_today_date<table>
 <tr>
 <td>Today's Date</td>
 <td>id=todaysDate</td>
-<td>typeTodayDate</td>
+<td>type_today_date</td>
 <td>y</td>
 </tr>
 </table>  </h2> <br>
 Type the today's date in mm/dd/yyyy format.
-
-<h2>type_random_email<table>
-<tr>
-<td>RandomEmail</td>
-<td>id=PQAUD_DOB</td>
-<td>type_random_email</td>
-<td>5</td>
-</tr>
-</table>  </h2> <br>
-Type Random Email id, Data column mentions the number of character. @gmail.com will automatically be appended.
 
 
 <h2>type_num_seq<table>
