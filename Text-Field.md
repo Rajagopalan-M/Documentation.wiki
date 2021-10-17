@@ -148,6 +148,44 @@ Type the today's date in mm/dd/yyyy format.
 </table>  </h2> <br>
 Type Random Email id, Data column mentions the number of character. @gmail.com will automatically be appended.
 
+
+<h2>type_num_seq<table>
+<tr>
+<td>House Number</td>
+<td>id=IDITForm@primaryAddressForDisplay@OTHER@addressVO@houseNr</td>
+<td>type_num_seq</td>
+<td>a=550</td>
+</tr>
+</table>
+</h2> <br>
+Types number sequentially when the testcase is being iterated.
+
+<h2>type_one_by_one<table>
+<tr>
+<td>Last/Company Name</td>
+<td>id=LastName</td>
+<td>type_one_by_one</td>
+<td>"b=Rajagopalan
+Vicky
+Sujin
+Selva
+Sivaram"
+</td>
+</tr>
+</table>
+</h2> <br>
+Types the data into the textfield one after another when iterating the testcase.
+
+<h2>copy_t1_to_t2<table>
+<tr>
+<td>Last/Company Name</td>
+<td>id=Loc1|id=loc2</td>
+<td>copy_t1_to_t2</td>
+<td></td>
+</tr>
+</table>
+</h2> <br>
+Copies the data from one text field to another. Two locators are given so first locator field data will be copied to second locator field.
 	
 <h2>typePreRequisite<table>
 <tr>
