@@ -97,17 +97,6 @@ Type into the text area and no wait for pageload when it tabs out.
 </table> </h2> <br>
 Clear the text field.
 
-<h2>typeRandomName<table>
-<tr>
-<td>Applicant First Name</td>
-<td>id=PQA_FirstName</td>
-<td>typeRandomName</td>
-<td>10</td>
-</tr>
-</table>  </h2> <br>
-Type the random string, data column will receive the number of character that random string has to be generated.
-
-
 <h2>type_random_name<table>
 <tr>
 <td>Driver's  Licence #</td>
