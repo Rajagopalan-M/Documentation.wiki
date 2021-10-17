@@ -165,12 +165,11 @@ Types number sequentially when the testcase is being iterated.
 <td>Last/Company Name</td>
 <td>id=LastName</td>
 <td>type_one_by_one</td>
-<td>"b=Rajagopalan
-Vicky
-Sujin
-Selva
-Sivaram"
-</td>
+<td>b=Rajagopalan<br>
+Vicky<br>
+Sujin<br>
+Selva<br>
+Sivaram</td>
 </tr>
 </table>
 </h2> <br>
