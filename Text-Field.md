@@ -186,11 +186,11 @@ Types the data into the textfield one after another when iterating the testcase.
 </h2> <br>
 Copies the data from one text field to another. Two locators are given so first locator field data will be copied to second locator field.
 	
-<h2>typePreRequisite<table>
+<h2>type_pre_requisite<table>
 <tr>
 <td>Policy/Quote Number</td>
 <td>id=shWF_DataValue</td>
-<td>typePreRequisite</td>
+<td>type_pre_requisite</td>
 <td>QuoteId</td>
 </tr>
 </table>  </h2> <br>
