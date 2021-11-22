@@ -157,6 +157,19 @@ Type the random gmail id, data column will the number to generate the random str
 </table>  </h2> <br>
 Type the today's date in mm/dd/yyyy format.
 
+<h2>type_past_date<table>
+<tr>
+<td>Customer Since</td>
+<td>id=customerSince</td>
+<td>type_past_date</td>
+<td>%m/%d/%Y<br>
+365
+</td>
+</tr>
+</table>  </h2> <br>
+Type the past date in mm/dd/yyyy format and it will substract the number of the days which is given in the data column. In the above example, it's 365.
+
+
 
 <h2>type_num_seq<table>
 <tr>
