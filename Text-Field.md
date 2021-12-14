@@ -10,7 +10,21 @@
 </tr>
 </table>
 </h2> <br>
-Types the data into the text_field and it clears the data in the text_field before it types and also press the tab button at the end.
+Clears the text field and then type the data into the text_field and then press the tab button at the end.
+
+<h2>type_with_no_clear
+<table>
+<tr>
+<td>Effective date</td>
+<td>id=PQ_EffectiveDate</td>
+<td>type_with_no_clear</td>
+<td>11/02/2018</td>
+</tr>
+</table>
+</h2> <br>
+Type the data into the text_field and then press the tab button at the end.
+
+
 
 <h2>type_and_no_tab
 <table>
