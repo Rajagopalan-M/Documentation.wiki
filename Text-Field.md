@@ -194,7 +194,18 @@ Type the past date in mm/dd/yyyy format and it will substract the number of the 
 </tr>
 </table>
 </h2> <br>
-Types number sequentially when the testcase is being iterated.
+Increment the number at the end of the variable, Here it is User1, so it increments for every iteration like User1, User2, User3, User4 etc
+
+<h2>type_seq<table>
+<tr>
+<td>UserName</td>
+<td>id=UserName</td>
+<td>type_seq</td>
+<td>var=User1</td>
+</tr>
+</table>
+</h2> <br>
+Increment the number at the end of the variable, here it is User1, so it increments for every iteration like User1, User2, User3, User4 etc
 
 <h2>type_one_by_one<table>
 <tr>
