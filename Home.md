@@ -2,9 +2,8 @@
 **Introducing TestBot**
 By Rajagopalan M
 
-In recent times, you've probably encountered the idea of codeless automation, which has garnered considerable attention. However, a fundamental question arises: Is it truly attainable to create a universal codeless tool for all web applications? In my view, this isn't feasible due to the substantial variations in the HTML structure of each application.
-
-Rather than striving to develop a universally applicable codeless tool for all web applications, my approach involves a meticulous examination of each specific web application. I craft code that is specifically tailored to the distinctive HTML structure of that particular application, effectively rendering it codeless for that specific case. To put it more simply, I customize TestBot to align with the requirements of each application, enabling users to effortlessly employ it as a codeless framework. I've successfully customized TestBot for IDIT, Coresuite, and Workers Comp.
+The concept of codeless automation has gained significant traction in recent years. However, an important question deserves consideration: is it truly possible to build a single codeless tool that works universally across all web applications? Given the considerable variation in HTML structures across different applications, such a goal is not realistically achievable.
+Rather than pursuing a universal solution, my methodology involves a thorough analysis of each individual web application, followed by the development of code specifically tailored to its HTML structure. This makes TestBot effectively codeless for that particular application. To date, this approach has been successfully applied to IDIT, Coresuite, and Workers Comp.
 
 
 
